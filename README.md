@@ -259,9 +259,6 @@ All queries live in [`SQL_Commands.sql`](SQL_Commands.sql). The script creates t
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
