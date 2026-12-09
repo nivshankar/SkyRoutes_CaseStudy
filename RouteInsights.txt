@@ -1,0 +1,8 @@
+RouteInsights - SkyRoutes Route Profitability Analysis
+
+1. Across 100,000 flights on 552 routes (Jan 2025 - Dec 2026), the network earned 130.78B in revenue against 113.80B in operating cost, a profit of 16.98B (13.0% margin).
+2. The most profitable routes are BLR-DEL (418M), DEL-BLR (385M), DEL-MAA (362M), MAA-DEL (311M) and BOM-CCU (240M); Delhi, Bengaluru and Kolkata lead as origin airports for profit.
+3. 85 routes lose money overall, with PNQ-BOM (-70.6M), BOM-PNQ (-66.4M) and HYD-MAA (-36.2M) the weakest; about 33% of all individual flights have cost above revenue.
+4. Average seat occupancy is steady at about 78% across every aircraft type, so profit differences come from cost and pricing rather than demand.
+5. Airbus A321neo (6.81B) and A320neo (6.49B) earn the most profit, while the Boeing 787-8 loses 1.74B in total, making it the biggest drag on results.
+6. Monthly profit peaks in May 2026 (1.29B) and is lowest in Feb 2025 (0.27B); recommended actions are to review 787-8 deployment and pricing, and to rework or cut the Pune-Mumbai and Hyderabad-Chennai routes.
